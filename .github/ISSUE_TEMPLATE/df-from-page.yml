@@ -11,12 +11,14 @@ body:
     id: repo-name
     attributes:
       label: Repository name
+      description: "Prefilled from the page. Do not change it: it is used to route your feedback."
     validations:
       required: true
   - type: input
     id: page-url
     attributes:
       label: Page URL
+      description: "Prefilled from the page. Do not change it: it is used to route your feedback."
     validations:
       required: true
   - type: input
